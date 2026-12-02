@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/v6/hero.svg" width="100%" alt="SKHDD — Concevoir. Construire. Explorer. Développement web, motion design, cybersécurité."></p>
+<p align="center"><img src="assets/v7/hero.svg" width="100%" alt="SKHDD — Concevoir. Construire. Explorer. Développement web, motion design, cybersécurité."></p>
 
 # SKHDD / Atelier numérique
 
@@ -7,26 +7,22 @@
 ## 01 / Projets
 
 <p align="center">
-<img src="assets/v6/kombin.svg" width="48%" alt="KOMBIN — SaaS de fidélisation numérique">
-<a href="https://elan-jobs.com"><img src="assets/v6/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi et assistance aux candidatures"></a>
-<img src="assets/v6/jewelry.svg" width="48%" alt="Boutique de bijoux — E-commerce et identité visuelle">
-<img src="assets/v6/khed.svg" width="48%" alt="Khed Studio — Création web et expériences digitales">
+<img src="assets/v7/kombin.svg" width="48%" alt="KOMBIN — SaaS de fidélisation numérique">
+<a href="https://elan-jobs.com"><img src="assets/v7/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi et assistance aux candidatures"></a>
 </p>
 
 | Projet | Champ d’exploration |
 | :--- | :--- |
 | **KOMBIN** | Fidélisation numérique, cartes, QR codes, logique de points et interfaces produit. |
 | **[ÉLAN](https://elan-jobs.com)** | Projet SaaS en développement, recherche d’emploi, préparation de CV et candidatures assistées par IA. |
-| **Boutique de bijoux** | Projet e-commerce, présentation de produits et univers visuel. |
-| **Khed Studio** | Initiative de création et d’amélioration de sites web. |
 
-**Autres réalisations :** [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw) (projet académique web), gestionnaire de contacts JavaFX et La Combine Food (création de contenu et promotion de restaurants).
+**Autres projets et explorations :** boutique de bijoux (e-commerce), Khed Studio (création web), [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw) (projet académique web), gestionnaire de contacts JavaFX et La Combine Food (création de contenu et promotion de restaurants).
 
-Les illustrations sont conceptuelles. Les projets privés ne sont pas exposés.
+Les illustrations sont conceptuelles. Les dépôts privés restent privés.
 
 ## 02 / Creative web & motion
 
-<p align="center"><img src="assets/v6/motion.svg" width="100%" alt="Creative web et motion design — Locomotive Scroll, parallaxe, transitions, micro-interactions et design responsive"></p>
+<p align="center"><img src="assets/v7/motion.svg" width="100%" alt="Creative web et motion design — Locomotive Scroll, parallaxe, transitions, micro-interactions et design responsive"></p>
 
 Je m’intéresse aux interfaces qui combinent direction artistique et développement frontend : composition, typographie, rythme visuel, motion design et narration au défilement.
 
@@ -39,13 +35,13 @@ Je m’intéresse aux interfaces qui combinent direction artistique et développ
 
 ## 03 / Développement & outils
 
-<p align="center"><img src="assets/v6/toolbox.svg" width="100%" alt="Technologies abordées : JavaScript, TypeScript, React, Angular, HTML/CSS, Java, JavaFX, Node.js, SQL, PostgreSQL, MariaDB, Git, GitHub, Railway, Cloudflare, Linux, pgAdmin"></p>
+<p align="center"><img src="assets/v7/toolbox.svg" width="100%" alt="Technologies abordées : JavaScript, TypeScript, React, Angular, HTML/CSS, Java, JavaFX, Node.js, SQL, PostgreSQL, MariaDB, Git, GitHub, Railway, Cloudflare, Linux, pgAdmin"></p>
 
 API REST · Modélisation de données · Intégration web · Tests · Débogage · Automatisation · Architecture applicative
 
 ## 04 / Cybersécurité
 
-<p align="center"><img src="assets/v6/security.svg" width="100%" alt="Sécurité applicative, authentification, analyse réseau avec Wireshark et Kali Linux, OSINT"></p>
+<p align="center"><img src="assets/v7/security.svg" width="100%" alt="Sécurité applicative, authentification, analyse réseau avec Wireshark et Kali Linux, OSINT"></p>
 
 Domaines explorés en pratique et en formation :
 
