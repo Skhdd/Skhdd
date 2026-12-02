@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="570" height="282" viewBox="0 0 570 282" role="img" font-family="Inter, Arial, Helvetica, sans-serif">
   <title>KOMBIN — Parcours de fidélité illustré : neuf tampons, scan au comptoir, menu offert</title>
+  <style>@keyframes scan{0%,10%{transform:translateY(-5px);opacity:0}18%{opacity:.9}40%{transform:translateY(17px);opacity:.9}48%,100%{transform:translateY(17px);opacity:0}}@keyframes reveal{0%,28%{opacity:.35;transform:translateY(3px)}54%,100%{opacity:1;transform:translateY(0)}}@keyframes progress{0%,28%{transform:scaleX(.9)}65%,100%{transform:scaleX(1)}}@keyframes reward{0%,50%{opacity:.35}77%,100%{opacity:1}}.scanline{opacity:0;animation:scan 4.6s ease both}.result{animation:reveal 4.6s ease both}.progress{transform-box:fill-box;transform-origin:left center;animation:progress 4.6s ease both}.reward{animation:reward 4.6s ease both}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142238"/><stop offset="1" stop-color="#101A2B"/></linearGradient>
     <linearGradient id="scene" x2="1" y2="1"><stop stop-color="#263D5B"/><stop offset="1" stop-color="#17263A"/></linearGradient>
@@ -27,7 +28,7 @@
     <rect x="62" y="143" width="115" height="35" rx="6" fill="#1C2C42" stroke="#3B526E"/>
     <rect x="68" y="149" width="23" height="23" rx="3" fill="#EDF3FA"/>
     <g fill="#1C2C42"><path d="M71 152h7v7h-7zM81 152h7v7h-7zM71 162h7v7h-7zM81 162h3v3h-3zM85 166h3v3h-3z"/><path d="M73 154h3v3h-3zM83 154h3v3h-3zM73 164h3v3h-3z" fill="#EDF3FA"/></g>
-    <text x="98" y="158" font-size="9" font-weight="700" fill="#EDF3FA">Mon QR</text><text x="98" y="169" font-size="8.5" fill="#ACBED4">À présenter</text>
+    <path class="scanline" d="M68 151H91" stroke="#EAB393" stroke-width="2" opacity="0"/><text x="98" y="158" font-size="9" font-weight="700" fill="#EDF3FA">Mon QR</text><text x="98" y="169" font-size="8.5" fill="#ACBED4">À présenter</text>
     <path d="M201 117H257" stroke="#F1B99B" stroke-width="1.8" stroke-dasharray="3 4"/>
     <circle cx="228" cy="117" r="12" fill="#273D56" stroke="#F1B99B"/>
     <path d="M223 117H233M229 113L233 117L229 121" fill="none" stroke="#F1B99B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -38,12 +39,12 @@
     <text x="302" y="75" font-size="13" fill="#D6E4F6" font-weight="700">Scan au comptoir</text>
     <circle cx="291" cy="111" r="12" fill="#F1B99B"/>
     <path d="M285 111l4 4 7-8" stroke="#253B53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <text x="311" y="116" fill="#EFF3F8" font-size="18" font-weight="700">+1 tampon</text>
-    <text x="514" y="116" text-anchor="end" font-size="13" fill="#F1B99B" font-weight="700">10 / 10</text>
-    <rect x="279" y="127" width="234" height="4" rx="2" fill="#334A65"/><rect x="279" y="127" width="234" height="4" rx="2" fill="#E7AD8F"/>
-    <rect x="279" y="142" width="234" height="31" rx="6" fill="#283D55"/>
+    <text class="result" x="311" y="116" fill="#EFF3F8" font-size="18" font-weight="700">+1 tampon</text>
+    <text class="result" x="514" y="116" text-anchor="end" font-size="13" fill="#F1B99B" font-weight="700">10 / 10</text>
+    <rect x="279" y="127" width="234" height="4" rx="2" fill="#334A65"/><rect class="progress" x="279" y="127" width="234" height="4" rx="2" fill="#E7AD8F"/>
+    <g class="reward"><rect x="279" y="142" width="234" height="31" rx="6" fill="#283D55"/>
     <g transform="translate(290 150)" fill="none" stroke="#F1B99B" stroke-width="1.3" stroke-linejoin="round"><path d="M0 5H17V17H0ZM-1 2H18V6H-1ZM8.5 2V17M8.5 2C-1 2 0 -7 5 -4L8.5 2C18 2 17 -7 12 -4Z"/></g>
-    <text x="315" y="155" fill="#F1B99B" font-size="9.5" font-weight="700">RÉCOMPENSE DÉBLOQUÉE</text><text x="315" y="167" fill="#EDF3FA" font-size="12" font-weight="700">1 menu offert</text>
+    <text x="315" y="155" fill="#F1B99B" font-size="9.5" font-weight="700">RÉCOMPENSE DÉBLOQUÉE</text><text x="315" y="167" fill="#EDF3FA" font-size="12" font-weight="700">1 menu offert</text></g>
   </g>
   <text x="22" y="233" fill="#EDF3FA" font-size="29" font-weight="700" letter-spacing="-.8">KOMBIN</text>
   <text x="22" y="258" fill="#ACBED4" font-size="15">Cartes de fidélité numériques pour les commerces</text>
