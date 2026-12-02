@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="SKHDD — Développement web, motion design et cybersécurité"></p>
+<p align="center"><img src="assets/hero.gif" width="100%" alt="SKHDD — « La meilleure façon de prédire l’avenir est de l’inventer. » — Alan Kay"></p>
 
 <h1 align="center">SKHDD / Atelier numérique</h1>
 
@@ -6,7 +6,7 @@
 
 ## Projets
 
-<p align="center"><img src="assets/kombin.svg" width="48%" alt="KOMBIN — Fidélisation numérique : carte client, scan et récompense"> <a href="https://elan-jobs.com"><img src="assets/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi, préparation du CV et du dossier de candidature"></a></p>
+<p align="center"><img src="assets/kombin.gif" width="48%" alt="KOMBIN — Fidélisation numérique : carte client, scan et récompense"> <a href="https://elan-jobs.com"><img src="assets/elan.gif" width="48%" alt="ÉLAN — Recherche d’emploi, préparation du CV et du dossier de candidature"></a></p>
 
 **KOMBIN** — Plateforme de fidélisation numérique : cartes, QR codes, logique de points et interfaces produit.  
 **ÉLAN** — Projet SaaS en développement, consacré à la recherche d’emploi et à la préparation de candidatures assistées par IA. [Découvrir ÉLAN](https://elan-jobs.com).
