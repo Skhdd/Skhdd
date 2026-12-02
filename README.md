@@ -1,57 +1,55 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="SKHDD — Concevoir. Construire. Explorer. Développement web, motion design, cybersécurité."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="SKHDD — Développement web, motion design et cybersécurité"></p>
 
-# SKHDD / Atelier numérique
+<h1 align="center">SKHDD / Atelier numérique</h1>
 
-Étudiant en informatique de gestion, j’explore le développement logiciel sous trois angles : **construire des produits utiles, créer des expériences web soignées et comprendre leur sécurité**. Mes projets personnels et académiques mêlent interfaces, logique métier, données et automatisation.
+<p align="center">Étudiant en informatique de gestion, je développe des projets personnels et académiques autour du logiciel, de l’expérience utilisateur et de la sécurité. J’aime relier une idée, son identité visuelle et son fonctionnement technique.</p>
 
-## 01 / Projets
+## Projets
 
-<p align="center">
-<img src="assets/kombin.svg" width="48%" alt="KOMBIN — SaaS de fidélisation numérique">
-<a href="https://elan-jobs.com"><img src="assets/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi et assistance aux candidatures"></a>
-</p>
+<p align="center"><img src="assets/kombin.svg" width="48%" alt="KOMBIN — Fidélisation numérique : carte client, scan et récompense"> <a href="https://elan-jobs.com"><img src="assets/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi, préparation du CV et du dossier de candidature"></a></p>
 
-| Projet | Champ d’exploration |
+**KOMBIN** — Plateforme de fidélisation numérique : cartes, QR codes, logique de points et interfaces produit.  
+**ÉLAN** — Projet SaaS en développement, consacré à la recherche d’emploi et à la préparation de candidatures assistées par IA. [Découvrir ÉLAN](https://elan-jobs.com).
+
+Autres projets : boutique de bijoux (e-commerce), Khed Studio (création web), [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw), gestionnaire de contacts JavaFX et La Combine Food.
+
+*Visuels conceptuels des parcours produit.*
+
+## Creative web & motion
+
+<p align="center"><img src="assets/motion.svg" width="100%" alt="Outils explorés : Figma, Photoshop, Illustrator, After Effects, Blender, Premiere Pro, DaVinci Resolve, GSAP, ScrollTrigger, Locomotive Scroll et Lenis"></p>
+
+- **UI/UX et identité visuelle** — Figma pour les maquettes et prototypes ; Photoshop et Illustrator pour les compositions et ressources graphiques.
+- **Motion design et audiovisuel** — After Effects pour l’animation graphique, Blender pour la 3D, Premiere Pro et DaVinci Resolve pour le montage.
+- **Animation frontend** — GSAP / ScrollTrigger, Locomotive Scroll, Lenis et transitions CSS pour explorer les interactions liées au défilement, le parallaxe et les micro-interactions.
+- **Qualité de l’interface** — responsive design, typographie, accessibilité et performance.
+
+Une version expérimentale de la vitrine KOMBIN intègre Locomotive Scroll et une narration réversible au défilement, adaptée aux écrans tactiles et aux préférences de mouvement réduit.
+
+## Développement & outils
+
+<p align="center"><img src="assets/toolbox.svg" width="100%" alt="VS Code, IntelliJ IDEA, Git, GitHub, Chrome DevTools, Postman, PostgreSQL, MariaDB, pgAdmin, DBeaver, Docker, Linux, WSL, Railway, Cloudflare, Playwright et GitHub Actions"></p>
+
+| Domaine | Technologies et outils abordés |
 | :--- | :--- |
-| **KOMBIN** | Fidélisation numérique, cartes, QR codes, logique de points et interfaces produit. |
-| **[ÉLAN](https://elan-jobs.com)** | Projet SaaS en développement, recherche d’emploi, préparation de CV et candidatures assistées par IA. |
+| Frontend | HTML, CSS, JavaScript, TypeScript, React, Angular |
+| Backend & applications | Node.js, Java, JavaFX, API REST |
+| Bases de données | SQL, PostgreSQL, MariaDB, pgAdmin, DBeaver |
+| Développement & tests | VS Code, IntelliJ IDEA, Postman, Chrome DevTools, Playwright |
+| Infrastructure & livraison | Git, GitHub, Docker, Linux, WSL, Railway, Cloudflare, GitHub Actions |
 
-**Autres projets et explorations :** boutique de bijoux (e-commerce), Khed Studio (création web), [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw) (projet académique web), gestionnaire de contacts JavaFX et La Combine Food (création de contenu et promotion de restaurants).
+## Cybersécurité
 
-Les illustrations sont conceptuelles. Les dépôts privés restent privés.
+<p align="center"><img src="assets/security.svg" width="100%" alt="Sécurité applicative, analyse réseau et OSINT : Postman, Chrome DevTools, Wireshark, Kali Linux, VirtualBox et WSL"></p>
 
-## 02 / Creative web & motion
+J’explore la sécurité des applications et des données dans des environnements de test autorisés.
 
-<p align="center"><img src="assets/motion.svg" width="100%" alt="Creative web et motion design — Locomotive Scroll, parallaxe, transitions, micro-interactions et design responsive"></p>
+- **AppSec** — sécurité des API, authentification, autorisation, sessions, validation des données et prévention des abus ; Postman et Chrome DevTools pour l’observation des échanges applicatifs.
+- **Analyse réseau** — Wireshark pour la lecture du trafic ; Kali Linux, VirtualBox et WSL comme environnements de pratique.
+- **OSINT** — recherche de sources ouvertes, recoupement de l’information et évaluation de l’exposition numérique.
 
-Je m’intéresse aux interfaces qui combinent direction artistique et développement frontend : composition, typographie, rythme visuel, motion design et narration au défilement.
-
-- **Locomotive Scroll :** exploration du défilement fluide, du parallaxe et des animations liées au scroll.
-- **Motion design :** transitions, micro-interactions et mise en scène des interfaces.
-- **Web design :** composition éditoriale, hiérarchie visuelle, responsive design et expérience utilisateur.
-- **Qualité d’expérience :** performance, accessibilité et prise en compte du mouvement réduit.
-
-**Application concrète :** une version expérimentale de la vitrine KOMBIN intègre Locomotive Scroll v5, une narration réversible au défilement et une adaptation aux écrans tactiles. Cette version est distincte de la vitrine en production.
-
-## 03 / Développement & outils
-
-<p align="center"><img src="assets/toolbox.svg" width="100%" alt="Technologies abordées : JavaScript, TypeScript, React, Angular, HTML/CSS, Java, JavaFX, Node.js, SQL, PostgreSQL, MariaDB, Git, GitHub, Railway, Cloudflare, Linux, pgAdmin"></p>
-
-API REST · Modélisation de données · Intégration web · Tests · Débogage · Automatisation · Architecture applicative
-
-## 04 / Cybersécurité
-
-<p align="center"><img src="assets/security.svg" width="100%" alt="Sécurité applicative, authentification, analyse réseau avec Wireshark et Kali Linux, OSINT"></p>
-
-Domaines explorés en pratique et en formation :
-
-- **AppSec :** sécurité des API, contrôle d’accès, gestion des sessions, validation des données et prévention de la fraude.
-- **Authentification :** étude de la robustesse des mécanismes de connexion et des protections contre les abus, tests dans des environnements autorisés.
-- **Analyse réseau :** Wireshark, Kali Linux, analyse du trafic et diagnostic.
-- **OSINT :** recherche en sources ouvertes, exposition numérique et recoupement de l’information.
-
-Je poursuis ma progression en sécurité web, OWASP, cybersécurité défensive et qualité logicielle.
+Je continue à approfondir la sécurité web, les recommandations OWASP, l’architecture logicielle et les tests.
 
 ---
 
-<sub>SKHDD / Web · Motion · Software · Security</sub>
+<p align="center"><sub>SKHDD · Web / Motion / Software / Security</sub></p>
