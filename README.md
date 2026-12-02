@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/v7/hero.svg" width="100%" alt="SKHDD — Concevoir. Construire. Explorer. Développement web, motion design, cybersécurité."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="SKHDD — Concevoir. Construire. Explorer. Développement web, motion design, cybersécurité."></p>
 
 # SKHDD / Atelier numérique
 
@@ -7,8 +7,8 @@
 ## 01 / Projets
 
 <p align="center">
-<img src="assets/v7/kombin.svg" width="48%" alt="KOMBIN — SaaS de fidélisation numérique">
-<a href="https://elan-jobs.com"><img src="assets/v7/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi et assistance aux candidatures"></a>
+<img src="assets/kombin.svg" width="48%" alt="KOMBIN — SaaS de fidélisation numérique">
+<a href="https://elan-jobs.com"><img src="assets/elan.svg" width="48%" alt="ÉLAN — Recherche d’emploi et assistance aux candidatures"></a>
 </p>
 
 | Projet | Champ d’exploration |
@@ -22,7 +22,7 @@ Les illustrations sont conceptuelles. Les dépôts privés restent privés.
 
 ## 02 / Creative web & motion
 
-<p align="center"><img src="assets/v7/motion.svg" width="100%" alt="Creative web et motion design — Locomotive Scroll, parallaxe, transitions, micro-interactions et design responsive"></p>
+<p align="center"><img src="assets/motion.svg" width="100%" alt="Creative web et motion design — Locomotive Scroll, parallaxe, transitions, micro-interactions et design responsive"></p>
 
 Je m’intéresse aux interfaces qui combinent direction artistique et développement frontend : composition, typographie, rythme visuel, motion design et narration au défilement.
 
@@ -35,13 +35,13 @@ Je m’intéresse aux interfaces qui combinent direction artistique et développ
 
 ## 03 / Développement & outils
 
-<p align="center"><img src="assets/v7/toolbox.svg" width="100%" alt="Technologies abordées : JavaScript, TypeScript, React, Angular, HTML/CSS, Java, JavaFX, Node.js, SQL, PostgreSQL, MariaDB, Git, GitHub, Railway, Cloudflare, Linux, pgAdmin"></p>
+<p align="center"><img src="assets/toolbox.svg" width="100%" alt="Technologies abordées : JavaScript, TypeScript, React, Angular, HTML/CSS, Java, JavaFX, Node.js, SQL, PostgreSQL, MariaDB, Git, GitHub, Railway, Cloudflare, Linux, pgAdmin"></p>
 
 API REST · Modélisation de données · Intégration web · Tests · Débogage · Automatisation · Architecture applicative
 
 ## 04 / Cybersécurité
 
-<p align="center"><img src="assets/v7/security.svg" width="100%" alt="Sécurité applicative, authentification, analyse réseau avec Wireshark et Kali Linux, OSINT"></p>
+<p align="center"><img src="assets/security.svg" width="100%" alt="Sécurité applicative, authentification, analyse réseau avec Wireshark et Kali Linux, OSINT"></p>
 
 Domaines explorés en pratique et en formation :
 
