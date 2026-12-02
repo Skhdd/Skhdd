@@ -20,7 +20,7 @@
 | **Boutique de bijoux** | Projet e-commerce, présentation de produits et univers visuel. |
 | **Khed Studio** | Initiative de création et d’amélioration de sites web. |
 
-**Autres réalisations :** [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw) (projet académique web), [gestionnaire de contacts JavaFX](https://github.com/Skhdd/gestionnaire-contacts-javafx) et La Combine Food (création de contenu et promotion de restaurants).
+**Autres réalisations :** [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw) (projet académique web), gestionnaire de contacts JavaFX et La Combine Food (création de contenu et promotion de restaurants).
 
 Les illustrations sont conceptuelles. Les projets privés ne sont pas exposés.
 
