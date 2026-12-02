@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="342" viewBox="0 0 1200 342" font-family="Inter, Arial, Helvetica, sans-serif" role="img">
+<title>SKHDD — Web, motion et cybersécurité</title>
+<defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="0.85"><stop stop-color="#101A2B"/><stop offset="0.6" stop-color="#243B5C"/><stop offset="1" stop-color="#344F74"/></linearGradient><linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#90ADD3"/><stop offset="0.55" stop-color="#D1D8E0"/><stop offset="1" stop-color="#E9A384"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="1198" height="340" rx="18"/></clipPath><clipPath id="scene"><rect x="733" y="69" width="431" height="193" rx="9"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="342" fill="url(#background)"/>
+<g clip-path="url(#scene)">
+<rect x="733" y="69" width="431" height="193" fill="url(#horizon)"/>
+<circle cx="1052" cy="199" r="41" fill="#F8C7A8" opacity=".8"/>
+<path d="M733 211L790 201L842 214L897 196L955 210L1015 201L1073 215L1121 202L1164 209V262H733Z" fill="#344861"/>
+<path d="M733 232L812 222L891 234L962 217L1035 229L1100 218L1164 232V262H733Z" fill="#192B42"/>
+<g stroke="#F3C1A5" stroke-width="1" opacity=".6"><path d="M1013 238H1084M1024 245H1073M1035 252H1062"/></g>
+<path d="M755 227H1144M787 227L866 139L944 227M866 139V227M812 200L866 139L919 200" stroke="#D8E4F1" stroke-width="1.5" fill="none" opacity=".65"/>
+<path d="M748 83H769M748 83V103M1150 83H1129M1150 83V103" stroke="#EDF3FA" stroke-width="1" opacity=".55" fill="none"/>
+</g><rect x="733" y="69" width="431" height="193" rx="9" stroke="#7794B8" fill="none" stroke-opacity=".5"/>
+<text x="38" y="38" fill="#A1BFE7" font-size="16" font-weight="700" letter-spacing="4">S K H D D</text><text x="1164" y="38" fill="#ACBED4" font-size="14" text-anchor="end" letter-spacing="2">DIGITAL WORKSHOP</text><path d="M36 58H1164" stroke="#587295" stroke-opacity=".6"/>
+<text x="38" y="124" fill="#EDF3FA" font-size="56" font-weight="700" letter-spacing="-2">Concevoir.</text><text x="38" y="184" fill="#EDF3FA" font-size="56" font-weight="700" letter-spacing="-2">Construire.</text><text x="38" y="244" fill="#F1B99B" font-size="56" font-weight="700" letter-spacing="-2">Explorer.</text>
+<path d="M36 282H1164" stroke="#587295" stroke-opacity=".6"/><g fill="#ACBED4" font-size="16" font-weight="700" letter-spacing="1.3"><text x="38" y="316">WEB ENGINEERING</text><text x="600" y="316" text-anchor="middle">CREATIVE MOTION</text><text x="1164" y="316" text-anchor="end">CYBERSECURITY</text></g></g><rect x="1" y="1" width="1198" height="340" rx="18" stroke="#34465E" fill="none"/></svg>
