@@ -1,50 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="570" height="282" viewBox="0 0 570 282" role="img" font-family="Inter, Arial, Helvetica, sans-serif">
-  <title>KOMBIN — Parcours de fidélité illustré : neuf tampons, scan au comptoir, menu offert</title>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142238"/><stop offset="1" stop-color="#101A2B"/></linearGradient>
-    <linearGradient id="scene" x2="1" y2="1"><stop stop-color="#263D5B"/><stop offset="1" stop-color="#17263A"/></linearGradient>
-    <linearGradient id="phone" x2="1" y2="1"><stop stop-color="#344B67"/><stop offset="1" stop-color="#0A111D"/></linearGradient>
-    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#F8E2CD"/><stop offset="1" stop-color="#EAB393"/></linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#9AB6D9" stroke-opacity=".08"/></pattern>
-    <clipPath id="frame"><rect x="16" y="42" width="538" height="155" rx="10"/></clipPath>
-  </defs>
-  <rect x=".5" y=".5" width="569" height="281" rx="15" fill="url(#bg)" stroke="#34465E"/>
-  <text x="22" y="28" fill="#F1B99B" font-size="13" font-weight="700" letter-spacing="1.7">01</text>
-  <text x="548" y="28" text-anchor="end" fill="#ACBED4" font-size="12" font-weight="700" letter-spacing="1.2">SAAS</text>
-  <g clip-path="url(#frame)">
-    <rect x="16" y="42" width="538" height="155" rx="10" fill="url(#scene)"/>
-    <rect x="16" y="42" width="538" height="155" fill="url(#grid)"/>
-    <ellipse cx="122" cy="191" rx="86" ry="13" fill="#080E18" opacity=".25"/>
-    <path d="M20 180H550" stroke="#7692B5" stroke-opacity=".16"/>
-    <rect x="46" y="49" width="147" height="220" rx="17" fill="url(#phone)" stroke="#7692B5" stroke-width="1.2"/>
-    <rect x="52" y="55" width="135" height="208" rx="12" fill="#111D2D"/>
-    <rect x="101" y="60" width="37" height="4" rx="2" fill="#40536C"/>
-    <text x="64" y="82" font-size="12" font-weight="700" fill="#EFF3F8">Le Comptoir</text>
-    <text x="176" y="82" text-anchor="end" font-size="10" fill="#AFC2D9">Fidélité</text>
-    <rect x="62" y="89" width="115" height="48" rx="7" fill="url(#card)"/>
-    <text x="71" y="103" font-size="9" fill="#3A4351" font-weight="700">9 / 10 TAMPONS</text>
-    <g fill="#354C67"><circle cx="72" cy="113" r="3.5"/><circle cx="91" cy="113" r="3.5"/><circle cx="110" cy="113" r="3.5"/><circle cx="129" cy="113" r="3.5"/><circle cx="148" cy="113" r="3.5"/><circle cx="72" cy="125" r="3.5"/><circle cx="91" cy="125" r="3.5"/><circle cx="110" cy="125" r="3.5"/><circle cx="129" cy="125" r="3.5"/><circle cx="148" cy="125" r="3.5" fill="none" stroke="#354C67" stroke-width="1"/></g>
-    <rect x="62" y="143" width="115" height="35" rx="6" fill="#1C2C42" stroke="#3B526E"/>
-    <rect x="68" y="149" width="23" height="23" rx="3" fill="#EDF3FA"/>
-    <g fill="#1C2C42"><path d="M71 152h7v7h-7zM81 152h7v7h-7zM71 162h7v7h-7zM81 162h3v3h-3zM85 166h3v3h-3z"/><path d="M73 154h3v3h-3zM83 154h3v3h-3zM73 164h3v3h-3z" fill="#EDF3FA"/></g>
-    <text x="98" y="158" font-size="9" font-weight="700" fill="#EDF3FA">Mon QR</text><text x="98" y="169" font-size="8.5" fill="#ACBED4">À présenter</text>
-    <path d="M201 117H257" stroke="#F1B99B" stroke-width="1.8" stroke-dasharray="3 4"/>
-    <circle cx="228" cy="117" r="12" fill="#273D56" stroke="#F1B99B"/>
-    <path d="M223 117H233M229 113L233 117L229 121" fill="none" stroke="#F1B99B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="264" y="55" width="264" height="130" rx="11" fill="#111C2C" stroke="#526C8E"/>
-    <rect x="264" y="55" width="264" height="31" rx="11" fill="#2A3E58"/>
-    <path d="M264 75H528V86H264Z" fill="#2A3E58"/>
-    <g transform="translate(278 65)" fill="none" stroke="#AFC9E9" stroke-width="1.5"><path d="M0 5V0H5M10 0H15V5M15 10V15H10M5 15H0V10M3 7.5H12"/></g>
-    <text x="302" y="75" font-size="13" fill="#D6E4F6" font-weight="700">Scan au comptoir</text>
-    <circle cx="291" cy="111" r="12" fill="#F1B99B"/>
-    <path d="M285 111l4 4 7-8" stroke="#253B53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <text x="311" y="116" fill="#EFF3F8" font-size="18" font-weight="700">+1 tampon</text>
-    <text x="514" y="116" text-anchor="end" font-size="13" fill="#F1B99B" font-weight="700">10 / 10</text>
-    <rect x="279" y="127" width="234" height="4" rx="2" fill="#334A65"/><rect x="279" y="127" width="234" height="4" rx="2" fill="#E7AD8F"/>
-    <rect x="279" y="142" width="234" height="31" rx="6" fill="#283D55"/>
-    <g transform="translate(290 150)" fill="none" stroke="#F1B99B" stroke-width="1.3" stroke-linejoin="round"><path d="M0 5H17V17H0ZM-1 2H18V6H-1ZM8.5 2V17M8.5 2C-1 2 0 -7 5 -4L8.5 2C18 2 17 -7 12 -4Z"/></g>
-    <text x="315" y="155" fill="#F1B99B" font-size="9.5" font-weight="700">RÉCOMPENSE DÉBLOQUÉE</text><text x="315" y="167" fill="#EDF3FA" font-size="12" font-weight="700">1 menu offert</text>
-  </g>
-  <text x="22" y="233" fill="#EDF3FA" font-size="29" font-weight="700" letter-spacing="-.8">KOMBIN</text>
-  <text x="22" y="258" fill="#ACBED4" font-size="15">Cartes de fidélité numériques pour les commerces</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">KOMBIN — De passage. Puis habitué.</title>
+<desc id="desc">Illustration conceptuelle : carte de fidélité noire et dorée, avec cinq tampons et récompense animée.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211c16"/><stop offset="1" stop-color="#0e1013"/></linearGradient>
+<linearGradient id="card" x2="1" y2="1"><stop stop-color="#302a21"/><stop offset="1" stop-color="#161615"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#f8d08b"/><stop offset="1" stop-color="#f2ab2f"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f2ab2f" stop-opacity=".12"/><stop offset="1" stop-color="#f2ab2f" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1000" height="320" rx="18"/></clipPath>
+</defs>
+<style>
+.stamp{animation:stamp 6s ease-in-out infinite}
+.reward{animation:reward 6s ease-in-out infinite}
+.ring{transform-origin:865px 160px;animation:ring 6s ease-out infinite}
+@keyframes stamp{0%,30%,100%{opacity:.15}45%,85%{opacity:1}}
+@keyframes reward{0%,40%,100%{opacity:.35}55%,85%{opacity:1}}
+@keyframes ring{0%,48%{opacity:0;transform:scale(.85)}58%{opacity:.55}80%,100%{opacity:0;transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.stamp,.reward,.ring{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1000" height="320" fill="url(#bg)"/>
+<ellipse cx="728" cy="160" rx="260" ry="180" fill="url(#halo)"/>
+<g fill="none" stroke="#f2ab2f" stroke-opacity=".08"><circle cx="728" cy="160" r="220"/><circle cx="728" cy="160" r="175"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="52" font-size="14" font-weight="700" letter-spacing="2.4" fill="#f2ab2f">01 / SAAS · FIDÉLITÉ</text>
+<text x="38" y="128" font-size="60" font-weight="700" letter-spacing="-2" fill="#f8f3e8">KOMBIN</text>
+<text x="40" y="174" font-size="24" fill="#eacb91">De passage. Puis habitué.</text>
+<path d="M40 232H400" stroke="#f2ab2f" stroke-opacity=".25"/>
+<text x="40" y="269" font-size="17" fill="#c5b9ab">Fidélité numérique</text>
+<rect x="475" y="58" width="485" height="204" rx="16" fill="#111212" fill-opacity=".72" stroke="#f2ab2f" stroke-opacity=".2"/>
+<rect x="499" y="88" width="284" height="144" rx="15" fill="url(#card)" stroke="#d3a04d" stroke-opacity=".65"/>
+<text x="521" y="124" font-size="18" font-weight="700" fill="#f8f0df">Carte fidélité</text>
+<g fill="url(#gold)"><circle cx="539" cy="167" r="14"/><circle cx="590" cy="167" r="14"/><circle cx="641" cy="167" r="14"/><circle cx="692" cy="167" r="14"/></g>
+<circle cx="743" cy="167" r="14" fill="none" stroke="#f2ab2f" stroke-width="1.5"/>
+<circle cx="743" cy="167" r="13" fill="url(#gold)" class="stamp"/>
+<text x="521" y="210" font-size="14" fill="#d2c2a9">Vos passages, vos récompenses.</text>
+<path d="M794 160H810" stroke="#f2ab2f" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="865" cy="160" r="46" fill="#f2ab2f" fill-opacity=".08" stroke="#f2ab2f" stroke-opacity=".55"/>
+<circle cx="865" cy="160" r="46" fill="none" stroke="#f2ab2f" stroke-width="1.5" class="ring"/>
+<path d="M849 160l11 11 22-24" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="reward"/>
+<text x="865" y="230" text-anchor="middle" font-size="13" fill="#eacb91">Récompense</text>
+</g></g><rect x=".5" y=".5" width="999" height="319" rx="18" fill="none" stroke="#f2ab2f" stroke-opacity=".22"/>
 </svg>
