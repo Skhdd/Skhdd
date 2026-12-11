@@ -4,19 +4,13 @@
 
 ## 01 / Projets sélectionnés
 
-### KOMBIN — Fidélité numérique
-
 <img src="assets/kombin.svg" width="100%" alt="KOMBIN : représentation conceptuelle du parcours carte, scan et récompense">
 
-Plateforme de fidélisation pour les commerces : cartes numériques, QR codes, gestion des passages et récompenses. Un projet personnel développé avec des outils d’assistance IA, de conception à validation technique.
-
-### ÉLAN — Assistant de recherche d’emploi
+**KOMBIN** — Fidélisation des commerces par cartes numériques, QR codes et récompenses. Projet personnel développé avec assistance IA.
 
 <a href="https://elan-jobs.com"><img src="assets/elan.svg" width="100%" alt="ÉLAN : représentation conceptuelle de la recherche d’offres et de la préparation des candidatures"></a>
 
-Projet SaaS en développement, orienté vers un agent capable de rechercher des offres, de préparer des candidatures personnalisées et d'accompagner leur suivi.
-
-[Découvrir ÉLAN ↗](https://elan-jobs.com)
+**ÉLAN** — Agent de recherche d’emploi et de préparation de candidatures, en développement. [Découvrir ↗](https://elan-jobs.com)
 
 ### Autres réalisations
 
@@ -24,7 +18,7 @@ Projet SaaS en développement, orienté vers un agent capable de rechercher des 
 - Boutique de bijoux — application de gestion et e-commerce.
 - Khed Studio — création web ; gestionnaire de contacts JavaFX ; La Combine Food.
 
-*Les illustrations de projets sont des visuels conceptuels, pas des captures certifiées des interfaces actuelles.*
+*Illustrations conceptuelles.*
 
 ## 02 / Développement
 
@@ -38,13 +32,9 @@ Projet SaaS en développement, orienté vers un agent capable de rechercher des 
 
 ## 03 / Design & motion
 
-J'explore la direction artistique, les interfaces responsive et les interactions au défilement.
-
 **Design** — Figma, Photoshop, Illustrator  
 **Motion & 3D** — After Effects, Blender, Premiere Pro, DaVinci Resolve  
 **Web immersif** — GSAP, ScrollTrigger, Locomotive Scroll, Lenis, transitions CSS
-
-Une expérimentation de vitrine KOMBIN associe défilement, parallaxe et narration réversible, avec attention portée aux écrans tactiles et à la réduction des mouvements.
 
 ## 04 / Sécurité applicative
 
