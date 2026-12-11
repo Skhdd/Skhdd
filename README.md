@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" width="100%" alt="Soufiane Kheddaoui — Développement d’applications. Du concept au produit."></p>
 
-Étudiant en bachelier informatique, orientation développement d’applications à l’ECI de Liège. Je conçois des applications et des expériences web en associant logique métier, design et attention portée à la sécurité.
+Je conçois des applications et des expériences web en associant logique métier, design et attention portée à la sécurité.
 
 ## 01 / Projets sélectionnés
 
@@ -14,7 +14,7 @@
 
 ### Autres réalisations
 
-- [PDW / HOOS](https://github.com/Skhdd/bv2026-kheddaoui-soufiane-pdw) — projet académique de développement d'applications.
+- HOOS — développement d'applications web.
 - Boutique de bijoux — application de gestion et e-commerce.
 - Khed Studio — création web ; gestionnaire de contacts JavaFX ; La Combine Food.
 
