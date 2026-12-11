@@ -1,14 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
-<title id="title">KOMBIN — De passage. Puis habitué.</title><desc id="desc">Illustration conceptuelle animée d'une carte de fidélité numérique, d'un scan et d'une récompense.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211c16"/><stop offset="1" stop-color="#0e1013"/></linearGradient><linearGradient id="card" x2="1" y2="1"><stop stop-color="#36302a"/><stop offset="1" stop-color="#141414"/></linearGradient><linearGradient id="gold"><stop stop-color="#f8d08b"/><stop offset=".55" stop-color="#f2ab2f"/><stop offset="1" stop-color="#99713a"/></linearGradient><clipPath id="frame"><rect width="1000" height="320" rx="18"/></clipPath></defs>
+<title id="title">KOMBIN — De passage. Puis habitué.</title>
+<desc id="desc">Illustration conceptuelle : carte de fidélité noire et dorée, avec cinq tampons et récompense animée.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211c16"/><stop offset="1" stop-color="#0e1013"/></linearGradient>
+<linearGradient id="card" x2="1" y2="1"><stop stop-color="#302a21"/><stop offset="1" stop-color="#161615"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#f8d08b"/><stop offset="1" stop-color="#f2ab2f"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f2ab2f" stop-opacity=".12"/><stop offset="1" stop-color="#f2ab2f" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1000" height="320" rx="18"/></clipPath>
+</defs>
 <style>
-.float{animation:float 7s ease-in-out infinite alternate}.scan{animation:scan 3.8s ease-in-out infinite;transform-origin:770px 147px}.glow{animation:glow 3.8s ease-in-out infinite}.dash{stroke-dasharray:6 9;animation:dash 3s linear infinite}
-@keyframes float{to{transform:translateY(-8px)}}@keyframes scan{0%,100%{transform:translateY(-26px);opacity:.45}50%{transform:translateY(26px);opacity:1}}@keyframes glow{50%{opacity:.45}}@keyframes dash{to{stroke-dashoffset:-45}}@media(prefers-reduced-motion:reduce){.float,.scan,.glow,.dash{animation:none}}
+.stamp{animation:stamp 6s ease-in-out infinite}
+.reward{animation:reward 6s ease-in-out infinite}
+.ring{transform-origin:865px 160px;animation:ring 6s ease-out infinite}
+@keyframes stamp{0%,30%,100%{opacity:.15}45%,85%{opacity:1}}
+@keyframes reward{0%,40%,100%{opacity:.35}55%,85%{opacity:1}}
+@keyframes ring{0%,48%{opacity:0;transform:scale(.85)}58%{opacity:.55}80%,100%{opacity:0;transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.stamp,.reward,.ring{animation:none}}
 </style>
-<g clip-path="url(#frame)"><rect width="1000" height="320" fill="url(#bg)"/><circle cx="850" cy="145" r="220" stroke="#f2ab2f" stroke-opacity=".09" fill="none"/><circle cx="850" cy="145" r="180" stroke="#f2ab2f" stroke-opacity=".09" fill="none"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="38" y="46" font-size="12" font-weight="700" letter-spacing="2.8" fill="#f2ab2f">01 / SAAS · FIDÉLITÉ</text><text x="35" y="112" font-size="54" font-weight="700" letter-spacing="-2" fill="#f8f3e8">KOMBIN</text><text x="38" y="156" font-size="22" fill="#eacb91">De passage. Puis habitué.</text><text x="38" y="193" font-size="17" fill="#bfb7ae">Cartes numériques · QR · Récompenses</text><path d="M38 230H397" stroke="#f2ab2f" stroke-opacity=".3"/><text x="38" y="263" font-size="13" letter-spacing="1.5" fill="#c5b9ab">EXPÉRIENCE CLIENT / COMMERÇANT</text>
-<g class="float"><rect x="475" y="81" width="204" height="145" rx="16" fill="url(#card)" stroke="#d3a04d" stroke-opacity=".65"/><text x="493" y="110" font-size="11" letter-spacing="1.8" fill="#f6c56a">CARTE FIDÉLITÉ</text><text x="493" y="140" font-size="19" font-weight="700" fill="#fff5df">Votre prochain cadeau</text><g fill="#f2ab2f"><circle cx="509" cy="174" r="10"/><circle cx="543" cy="174" r="10"/><circle cx="577" cy="174" r="10"/><circle cx="611" cy="174" r="10"/></g><circle cx="645" cy="174" r="10" fill="none" stroke="#f2ab2f" class="glow"/><text x="493" y="208" font-size="12" fill="#d2c2a9">4 / 5 passages</text></g>
-<path d="M685 153H714" stroke="#f2ab2f" stroke-width="2" fill="none" class="dash"/>
-<rect x="723" y="77" width="95" height="154" rx="18" fill="#111316" stroke="#998a70"/><rect x="731" y="91" width="79" height="126" rx="10" fill="#1e2224"/><g fill="#e9ddc9"><path d="M744 119h18v18h-18zm34 0h18v18h-18zm-34 34h18v18h-18zm28-11h8v8h-8zm10 13h8v16h-8zm-14 8h8v8h-8z"/><path d="M749 124h8v8h-8zm34 0h8v8h-8zm-34 34h8v8h-8z" fill="#1e2224"/></g><path d="M738 147H803" stroke="#f2ab2f" stroke-width="2" class="scan"/><text x="770" y="204" text-anchor="middle" font-size="10" fill="#e6c997">SCAN</text>
-<path d="M826 153H853" stroke="#f2ab2f" stroke-width="2" class="dash"/><circle cx="911" cy="153" r="50" fill="#f2ab2f" fill-opacity=".08" stroke="#f2ab2f" stroke-opacity=".55"/><circle cx="911" cy="153" r="40" fill="none" stroke="#f2ab2f" stroke-opacity=".4" class="glow"/><path d="M895 153l11 11 22-24" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="911" y="224" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1" fill="#f2ab2f">RÉCOMPENSE</text>
-<text x="962" y="290" text-anchor="end" font-size="11" letter-spacing="2" fill="#9d8e78">VISUEL CONCEPTUEL</text></g></g><rect x=".5" y=".5" width="999" height="319" rx="18" fill="none" stroke="#f2ab2f" stroke-opacity=".22"/></svg>
+<g clip-path="url(#frame)">
+<rect width="1000" height="320" fill="url(#bg)"/>
+<ellipse cx="728" cy="160" rx="260" ry="180" fill="url(#halo)"/>
+<g fill="none" stroke="#f2ab2f" stroke-opacity=".08"><circle cx="728" cy="160" r="220"/><circle cx="728" cy="160" r="175"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="52" font-size="14" font-weight="700" letter-spacing="2.4" fill="#f2ab2f">01 / SAAS · FIDÉLITÉ</text>
+<text x="38" y="128" font-size="60" font-weight="700" letter-spacing="-2" fill="#f8f3e8">KOMBIN</text>
+<text x="40" y="174" font-size="24" fill="#eacb91">De passage. Puis habitué.</text>
+<path d="M40 232H400" stroke="#f2ab2f" stroke-opacity=".25"/>
+<text x="40" y="269" font-size="17" fill="#c5b9ab">Fidélité numérique</text>
+<rect x="475" y="58" width="485" height="204" rx="16" fill="#111212" fill-opacity=".72" stroke="#f2ab2f" stroke-opacity=".2"/>
+<rect x="499" y="88" width="284" height="144" rx="15" fill="url(#card)" stroke="#d3a04d" stroke-opacity=".65"/>
+<text x="521" y="124" font-size="18" font-weight="700" fill="#f8f0df">Carte fidélité</text>
+<g fill="url(#gold)"><circle cx="539" cy="167" r="14"/><circle cx="590" cy="167" r="14"/><circle cx="641" cy="167" r="14"/><circle cx="692" cy="167" r="14"/></g>
+<circle cx="743" cy="167" r="14" fill="none" stroke="#f2ab2f" stroke-width="1.5"/>
+<circle cx="743" cy="167" r="13" fill="url(#gold)" class="stamp"/>
+<text x="521" y="210" font-size="14" fill="#d2c2a9">Vos passages, vos récompenses.</text>
+<path d="M794 160H810" stroke="#f2ab2f" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="865" cy="160" r="46" fill="#f2ab2f" fill-opacity=".08" stroke="#f2ab2f" stroke-opacity=".55"/>
+<circle cx="865" cy="160" r="46" fill="none" stroke="#f2ab2f" stroke-width="1.5" class="ring"/>
+<path d="M849 160l11 11 22-24" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="reward"/>
+<text x="865" y="230" text-anchor="middle" font-size="13" fill="#eacb91">Récompense</text>
+</g></g><rect x=".5" y=".5" width="999" height="319" rx="18" fill="none" stroke="#f2ab2f" stroke-opacity=".22"/>
+</svg>
