@@ -6,22 +6,22 @@
 
 <br>
 
-Je développe des applications web et je m'intéresse au design d'interface et à la sécurité.
+I build web applications and explore interface design and application security.
 
 <br>
 
-### 01 — Projets
+### 01 — Projects
 
 <a href="https://combinepass-beta.up.railway.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kombin-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/kombin-light.svg">
-    <img alt="KOMBIN — SaaS de fidélisation numérique pour restaurants et commerces" src="./assets/kombin-light.svg" width="100%">
+    <img alt="KOMBIN — Digital loyalty platform for restaurants and retailers" src="./assets/kombin-light.svg" width="100%">
   </picture>
 </a>
 
-**KOMBIN** — Cartes de fidélité numériques pour restaurants et commerces, avec QR codes, récompenses et statistiques.
-[Découvrir KOMBIN ↗](https://combinepass-beta.up.railway.app)
+**KOMBIN** — Digital loyalty cards for restaurants and retailers, with QR codes, rewards and analytics.
+[Explore KOMBIN ↗](https://combinepass-beta.up.railway.app)
 
 <br>
 
@@ -29,12 +29,12 @@ Je développe des applications web et je m'intéresse au design d'interface et �
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/elan-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/elan-light.svg">
-    <img alt="ÉLAN — Agent de recherche d'emploi et préparation de candidatures personnalisées" src="./assets/elan-light.svg" width="100%">
+    <img alt="ÉLAN — Job search agent and tailored application preparation" src="./assets/elan-light.svg" width="100%">
   </picture>
 </a>
 
-**ÉLAN** — Outil de recherche d'emploi et de préparation de candidatures personnalisées. *En développement.*
-[Découvrir ÉLAN ↗](https://elan-jobs.com)
+**ÉLAN** — A tool for finding jobs and preparing tailored applications. *In development.*
+[Explore ÉLAN ↗](https://elan-jobs.com)
 
 <br>
 
@@ -44,11 +44,11 @@ Je développe des applications web et je m'intéresse au design d'interface et �
   <img alt="" src="./assets/divider-light.svg" width="100%">
 </picture>
 
-### 02 — Autres réalisations
+### 02 — Other projects
 
-- **HOOS** — Application web full-stack (`Angular`, `NestJS`, `PostgreSQL`).
-- **Boutique de bijoux** — Application de gestion et e-commerce.
-- **La Combine Food** — Création web.
+- **HOOS** — Full-stack web application (`Angular`, `NestJS`, `PostgreSQL`).
+- **Jewelry store** — Management and e-commerce application.
+- **La Combine Food** — Web design.
 
 <br>
 
@@ -58,14 +58,14 @@ Je développe des applications web et je m'intéresse au design d'interface et �
   <img alt="" src="./assets/divider-light.svg" width="100%">
 </picture>
 
-### 03 — Technologies utilisées
+### 03 — Technologies used
 
-| Domaine | Technologies & outils |
+| Area | Technologies & tools |
 | :--- | :--- |
-| **Développement web** | `TypeScript` · `JavaScript` · `React` · `Angular` · `Node.js` · `NestJS` · `Java` · `SQL` · `PostgreSQL` |
-| **Infrastructure & tests** | `Git` · `Docker` · `Linux` · `Railway` · `Cloudflare (Workers, D1, R2)` · `Jest` · `Vitest` · `Playwright` |
-| **Design & mouvement** | `Figma` · `Tailwind CSS` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
-| **Sécurité applicative** *(exploration)* | Authentification · Autorisation · Sessions · Validation des données · `OWASP` · Analyse réseau (`Wireshark`) |
+| **Web development** | `TypeScript` · `JavaScript` · `React` · `Angular` · `Node.js` · `NestJS` · `Java` · `SQL` · `PostgreSQL` |
+| **Infrastructure & testing** | `Git` · `Docker` · `Linux` · `Railway` · `Cloudflare (Workers, D1, R2)` · `Jest` · `Vitest` · `Playwright` |
+| **Design & motion** | `Figma` · `Tailwind CSS` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
+| **Application security** *(exploring)* | Authentication · Authorization · Sessions · Data validation · `OWASP` · Network analysis (`Wireshark`) |
 
 <br>
 
