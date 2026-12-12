@@ -6,22 +6,31 @@
 
 <br>
 
-Je développe des applications web et je m'intéresse au design d'interface et à la sécurité.
+I work on full-stack web applications, with a particular interest in interface design, software architecture and application security.
+
+My current projects explore digital loyalty, AI-assisted workflows and business applications. I enjoy working across the stack, from the first interface sketches to APIs, databases and testing.
 
 <br>
 
-### 01 — Projets
+### 01 — Projects
 
 <a href="https://combinepass-beta.up.railway.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kombin-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/kombin-light.svg">
-    <img alt="KOMBIN — SaaS de fidélisation numérique pour restaurants et commerces" src="./assets/kombin-light.svg" width="100%">
+    <img alt="KOMBIN — Digital loyalty platform for restaurants and retailers" src="./assets/kombin-light.svg" width="100%">
   </picture>
 </a>
 
-**KOMBIN** — Cartes de fidélité numériques pour restaurants et commerces, avec QR codes, récompenses et statistiques.
-[Découvrir KOMBIN ↗](https://combinepass-beta.up.railway.app)
+**KOMBIN** — A digital loyalty platform for restaurants and retailers.
+
+- Customizable loyalty cards and a mobile customer wallet.
+- Dynamic QR codes, checkout scanning and reward management.
+- Merchant dashboards, customer insights and subscription workflows.
+
+**Built with:** TypeScript, Node.js, PostgreSQL, Stripe, Railway and Cloudflare R2.
+
+[Explore KOMBIN ↗](https://combinepass-beta.up.railway.app)
 
 <br>
 
@@ -29,12 +38,19 @@ Je développe des applications web et je m'intéresse au design d'interface et �
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/elan-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/elan-light.svg">
-    <img alt="ÉLAN — Agent de recherche d'emploi et préparation de candidatures personnalisées" src="./assets/elan-light.svg" width="100%">
+    <img alt="ÉLAN — Job search agent and tailored application preparation" src="./assets/elan-light.svg" width="100%">
   </picture>
 </a>
 
-**ÉLAN** — Outil de recherche d'emploi et de préparation de candidatures personnalisées. *En développement.*
-[Découvrir ÉLAN ↗](https://elan-jobs.com)
+**ÉLAN** — An AI-assisted job search and application tool. *In development.*
+
+- Job discovery and matching based on a candidate's profile.
+- Personalized application preparation and Gmail integration.
+- A web interface backed by Cloudflare's edge infrastructure.
+
+**Built with:** React, TypeScript, Tailwind CSS, Drizzle ORM and Cloudflare Workers.
+
+[Explore ÉLAN ↗](https://elan-jobs.com)
 
 <br>
 
@@ -44,11 +60,13 @@ Je développe des applications web et je m'intéresse au design d'interface et �
   <img alt="" src="./assets/divider-light.svg" width="100%">
 </picture>
 
-### 02 — Autres réalisations
+### 02 — Other projects
 
-- **HOOS** — Application web full-stack (`Angular`, `NestJS`, `PostgreSQL`).
-- **Boutique de bijoux** — Application de gestion et e-commerce.
-- **La Combine Food** — Création web.
+- **HOOS** — Full-stack web application using Angular and NestJS, with a REST API, PostgreSQL, authentication and automated tests.
+- **Jewelry store** — Management and e-commerce application.
+- **La Combine Food** — Web design for a food brand.
+
+<sub>The animated project diagrams are conceptual illustrations.</sub>
 
 <br>
 
@@ -58,14 +76,36 @@ Je développe des applications web et je m'intéresse au design d'interface et �
   <img alt="" src="./assets/divider-light.svg" width="100%">
 </picture>
 
-### 03 — Technologies utilisées
+### 03 — Technologies used
 
-| Domaine | Technologies & outils |
+| Area | Technologies & tools |
 | :--- | :--- |
-| **Développement web** | `TypeScript` · `JavaScript` · `React` · `Angular` · `Node.js` · `NestJS` · `Java` · `SQL` · `PostgreSQL` |
-| **Infrastructure & tests** | `Git` · `Docker` · `Linux` · `Railway` · `Cloudflare (Workers, D1, R2)` · `Jest` · `Vitest` · `Playwright` |
-| **Design & mouvement** | `Figma` · `Tailwind CSS` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
-| **Sécurité applicative** *(exploration)* | Authentification · Autorisation · Sessions · Validation des données · `OWASP` · Analyse réseau (`Wireshark`) |
+| **Frontend** | `HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Angular` · `Tailwind CSS` |
+| **Backend & APIs** | `Node.js` · `NestJS` · `Java` · REST APIs · Swagger |
+| **Data & storage** | `SQL` · `PostgreSQL` · `MariaDB` · `TypeORM` · `Drizzle ORM` · `Cloudflare D1` · `R2` |
+| **Infrastructure** | `Git` · `GitHub` · `Docker` · `Linux` · `WSL` · `Railway` · `Cloudflare Workers` |
+| **Testing & debugging** | `Jest` · `Vitest` · `Playwright` · `Postman` · Chrome DevTools |
+| **Design & motion** | `Figma` · `Photoshop` · `Illustrator` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
+| **Application security** *(exploring)* | Authentication · Authorization · Sessions · Data validation · `OWASP` · Network analysis (`Wireshark`) |
+
+<sub>Technologies used across projects and experiments; experience varies by tool.</sub>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-light.svg" width="100%">
+</picture>
+
+### 04 — Current interests
+
+- **Product engineering** — turning real-world workflows into useful web applications.
+- **Creative development** — interactive interfaces, motion design and responsive experiences.
+- **Software reliability** — testing, maintainable code, secure authentication and data protection.
+- **AI-assisted development** — exploring how agents can help with automation, research and software development.
+
+[GitHub repositories ↗](https://github.com/Skhdd?tab=repositories)
 
 <br>
 

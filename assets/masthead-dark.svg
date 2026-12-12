@@ -50,7 +50,7 @@
     <line x1="6" y1="36" x2="6" y2="44"/>
     <line x1="2" y1="40" x2="10" y2="40"/>
   </g>
-  <text x="20" y="44" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" letter-spacing="1.6" fill="#7d8590">PROFIL GITHUB</text>
+  <text x="20" y="44" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" letter-spacing="1.6" fill="#7d8590">GITHUB PROFILE</text>
 
   <!-- Top right handle & live indicator -->
   <circle class="pulse-dot" cx="722" cy="40" r="3.5" fill="#ff4d2e"/>
@@ -66,9 +66,9 @@
   <line x1="484" y1="54" x2="484" y2="178" stroke="#2b323c" stroke-width="1"/>
 
   <!-- Right editorial metadata block -->
-  <text x="516" y="84" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" letter-spacing="1.6" fill="#ff4d2e">DÉVELOPPEMENT</text>
-  <text x="516" y="108" class="sans" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">Applications web</text>
-  <text x="516" y="130" class="sans" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9ba3ae">Interface · Architecture · Sécurité</text>
+  <text x="516" y="84" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="11.5" letter-spacing="1.6" fill="#ff4d2e">DEVELOPMENT</text>
+  <text x="516" y="108" class="sans" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">Web applications</text>
+  <text x="516" y="130" class="sans" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#9ba3ae">Interface · Architecture · Security</text>
 
   <!-- Precision vernier scale -->
   <g>
@@ -110,6 +110,6 @@
 
   <!-- Bottom architectural rule -->
   <line x1="0" y1="204" x2="800" y2="204" stroke="#2b323c" stroke-width="1"/>
-  <text x="0" y="195" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="10.5" letter-spacing="1.3" fill="#7d8590">KOMBIN  ·  ÉLAN  ·  PROJETS</text>
+  <text x="0" y="195" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="10.5" letter-spacing="1.3" fill="#7d8590">KOMBIN  ·  ÉLAN  ·  PROJECTS</text>
   <text x="800" y="195" text-anchor="end" class="mono" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#7d8590"></text>
 </svg>
