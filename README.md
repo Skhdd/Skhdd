@@ -48,8 +48,7 @@ Je développe des applications web et je m'intéresse au design d'interface et �
 
 - **HOOS** — Application web full-stack (`Angular`, `NestJS`, `PostgreSQL`).
 - **Boutique de bijoux** — Application de gestion et e-commerce.
-- **Khed Studio** & **La Combine Food** — Créations web.
-- **Gestionnaire de contacts** — Application desktop en `Java` / `JavaFX`.
+- **La Combine Food** — Création web.
 
 <br>
 
