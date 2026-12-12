@@ -6,7 +6,9 @@
 
 <br>
 
-I build web applications and explore interface design and application security.
+I work on full-stack web applications, with a particular interest in interface design, software architecture and application security.
+
+My current projects explore digital loyalty, AI-assisted workflows and business applications. I enjoy working across the stack, from the first interface sketches to APIs, databases and testing.
 
 <br>
 
@@ -20,7 +22,14 @@ I build web applications and explore interface design and application security.
   </picture>
 </a>
 
-**KOMBIN** — Digital loyalty cards for restaurants and retailers, with QR codes, rewards and analytics.
+**KOMBIN** — A digital loyalty platform for restaurants and retailers.
+
+- Customizable loyalty cards and a mobile customer wallet.
+- Dynamic QR codes, checkout scanning and reward management.
+- Merchant dashboards, customer insights and subscription workflows.
+
+**Built with:** TypeScript, Node.js, PostgreSQL, Stripe, Railway and Cloudflare R2.
+
 [Explore KOMBIN ↗](https://combinepass-beta.up.railway.app)
 
 <br>
@@ -33,7 +42,14 @@ I build web applications and explore interface design and application security.
   </picture>
 </a>
 
-**ÉLAN** — A tool for finding jobs and preparing tailored applications. *In development.*
+**ÉLAN** — An AI-assisted job search and application tool. *In development.*
+
+- Job discovery and matching based on a candidate's profile.
+- Personalized application preparation and Gmail integration.
+- A web interface backed by Cloudflare's edge infrastructure.
+
+**Built with:** React, TypeScript, Tailwind CSS, Drizzle ORM and Cloudflare Workers.
+
 [Explore ÉLAN ↗](https://elan-jobs.com)
 
 <br>
@@ -46,9 +62,11 @@ I build web applications and explore interface design and application security.
 
 ### 02 — Other projects
 
-- **HOOS** — Full-stack web application (`Angular`, `NestJS`, `PostgreSQL`).
+- **HOOS** — Full-stack web application using Angular and NestJS, with a REST API, PostgreSQL, authentication and automated tests.
 - **Jewelry store** — Management and e-commerce application.
-- **La Combine Food** — Web design.
+- **La Combine Food** — Web design for a food brand.
+
+<sub>The animated project diagrams are conceptual illustrations.</sub>
 
 <br>
 
@@ -62,10 +80,32 @@ I build web applications and explore interface design and application security.
 
 | Area | Technologies & tools |
 | :--- | :--- |
-| **Web development** | `TypeScript` · `JavaScript` · `React` · `Angular` · `Node.js` · `NestJS` · `Java` · `SQL` · `PostgreSQL` |
-| **Infrastructure & testing** | `Git` · `Docker` · `Linux` · `Railway` · `Cloudflare (Workers, D1, R2)` · `Jest` · `Vitest` · `Playwright` |
-| **Design & motion** | `Figma` · `Tailwind CSS` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
+| **Frontend** | `HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Angular` · `Tailwind CSS` |
+| **Backend & APIs** | `Node.js` · `NestJS` · `Java` · REST APIs · Swagger |
+| **Data & storage** | `SQL` · `PostgreSQL` · `MariaDB` · `TypeORM` · `Drizzle ORM` · `Cloudflare D1` · `R2` |
+| **Infrastructure** | `Git` · `GitHub` · `Docker` · `Linux` · `WSL` · `Railway` · `Cloudflare Workers` |
+| **Testing & debugging** | `Jest` · `Vitest` · `Playwright` · `Postman` · Chrome DevTools |
+| **Design & motion** | `Figma` · `Photoshop` · `Illustrator` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
 | **Application security** *(exploring)* | Authentication · Authorization · Sessions · Data validation · `OWASP` · Network analysis (`Wireshark`) |
+
+<sub>Technologies used across projects and experiments; experience varies by tool.</sub>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-light.svg" width="100%">
+</picture>
+
+### 04 — Current interests
+
+- **Product engineering** — turning real-world workflows into useful web applications.
+- **Creative development** — interactive interfaces, motion design and responsive experiences.
+- **Software reliability** — testing, maintainable code, secure authentication and data protection.
+- **AI-assisted development** — exploring how agents can help with automation, research and software development.
+
+[GitHub repositories ↗](https://github.com/Skhdd?tab=repositories)
 
 <br>
 
