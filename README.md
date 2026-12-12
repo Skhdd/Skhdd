@@ -1,47 +1,76 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Soufiane Kheddaoui — Développement d’applications. Du concept au produit."></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg">
+  <img alt="Soufiane Kheddaoui — @Skhdd" src="./assets/masthead-light.svg" width="100%">
+</picture>
 
-Je conçois des applications et des expériences web en associant logique métier, design et attention portée à la sécurité.
+<br>
 
-## 01 / Projets sélectionnés
+Je développe des applications web et je m'intéresse au design d'interface et à la sécurité.
 
-<img src="assets/kombin.svg" width="100%" alt="KOMBIN : représentation conceptuelle du parcours carte, scan et récompense">
+<br>
 
-**KOMBIN** — Fidélisation des commerces par cartes numériques, QR codes et récompenses. Projet personnel développé avec assistance IA.
+### 01 — Projets
 
-<a href="https://elan-jobs.com"><img src="assets/elan.svg" width="100%" alt="ÉLAN : représentation conceptuelle de la recherche d’offres et de la préparation des candidatures"></a>
+<a href="https://combinepass-beta.up.railway.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kombin-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/kombin-light.svg">
+    <img alt="KOMBIN — SaaS de fidélisation numérique pour restaurants et commerces" src="./assets/kombin-light.svg" width="100%">
+  </picture>
+</a>
 
-**ÉLAN** — Agent de recherche d’emploi et de préparation de candidatures, en développement. [Découvrir ↗](https://elan-jobs.com)
+**KOMBIN** — Cartes de fidélité numériques pour restaurants et commerces, avec QR codes, récompenses et statistiques.
+[Découvrir KOMBIN ↗](https://combinepass-beta.up.railway.app)
 
-### Autres réalisations
+<br>
 
-- HOOS — développement d'applications web.
-- Boutique de bijoux — application de gestion et e-commerce.
-- Khed Studio — création web ; gestionnaire de contacts JavaFX ; La Combine Food.
+<a href="https://elan-jobs.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/elan-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/elan-light.svg">
+    <img alt="ÉLAN — Agent de recherche d'emploi et préparation de candidatures personnalisées" src="./assets/elan-light.svg" width="100%">
+  </picture>
+</a>
 
-*Illustrations conceptuelles.*
+**ÉLAN** — Outil de recherche d'emploi et de préparation de candidatures personnalisées. *En développement.*
+[Découvrir ÉLAN ↗](https://elan-jobs.com)
 
-## 02 / Développement
+<br>
 
-| Domaine | Technologies et outils abordés |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-light.svg" width="100%">
+</picture>
+
+### 02 — Autres réalisations
+
+- **HOOS** — Application web full-stack (`Angular`, `NestJS`, `PostgreSQL`).
+- **Boutique de bijoux** — Application de gestion et e-commerce.
+- **La Combine Food** — Création web.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-light.svg" width="100%">
+</picture>
+
+### 03 — Technologies utilisées
+
+| Domaine | Technologies & outils |
 | :--- | :--- |
-| Frontend | HTML, CSS, JavaScript, TypeScript, React, Angular |
-| Backend | Node.js, Java, JavaFX, API REST |
-| Données | SQL, PostgreSQL, MariaDB, pgAdmin, DBeaver |
-| Tests & outils | VS Code, IntelliJ IDEA, Postman, Chrome DevTools, Playwright |
-| Infrastructure | Git, GitHub, Docker, Linux, WSL, Railway, Cloudflare, GitHub Actions |
+| **Développement web** | `TypeScript` · `JavaScript` · `React` · `Angular` · `Node.js` · `NestJS` · `Java` · `SQL` · `PostgreSQL` |
+| **Infrastructure & tests** | `Git` · `Docker` · `Linux` · `Railway` · `Cloudflare (Workers, D1, R2)` · `Jest` · `Vitest` · `Playwright` |
+| **Design & mouvement** | `Figma` · `Tailwind CSS` · `GSAP` · `Lenis` · `After Effects` · `Blender` |
+| **Sécurité applicative** *(exploration)* | Authentification · Autorisation · Sessions · Validation des données · `OWASP` · Analyse réseau (`Wireshark`) |
 
-## 03 / Design & motion
+<br>
 
-**Design** — Figma, Photoshop, Illustrator  
-**Motion & 3D** — After Effects, Blender, Premiere Pro, DaVinci Resolve  
-**Web immersif** — GSAP, ScrollTrigger, Locomotive Scroll, Lenis, transitions CSS
-
-## 04 / Sécurité applicative
-
-Je développe mes connaissances en sécurité dans des environnements de pratique autorisés : authentification, autorisation, sessions, validation des données, recommandations OWASP, analyse réseau et OSINT.
-
-**Outils explorés :** Postman, Chrome DevTools, Wireshark, Kali Linux, VirtualBox et WSL.
-
----
-
-<p align="center"><sub>SKHDD / SOFTWARE · DESIGN · SECURITY</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/colophon-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/colophon-light.svg">
+  <img alt="SKHDD — Soufiane Kheddaoui" src="./assets/colophon-light.svg" width="100%">
+</picture>

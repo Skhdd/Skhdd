@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 32" width="800" height="32" role="presentation" aria-hidden="true">
+  <style>
+    .runner {
+      animation: glide 9s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+    @keyframes glide {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(260px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .runner { animation: none; }
+    }
+  </style>
+  <line x1="0" y1="16" x2="800" y2="16" stroke="#2b323c" stroke-width="1"/>
+  <line x1="0" y1="11" x2="0" y2="21" stroke="#3d4551" stroke-width="1.5"/>
+  <line x1="800" y1="11" x2="800" y2="21" stroke="#3d4551" stroke-width="1.5"/>
+  <rect class="runner" x="252" y="14.5" width="36" height="3" fill="#ff4d2e"/>
+</svg>
